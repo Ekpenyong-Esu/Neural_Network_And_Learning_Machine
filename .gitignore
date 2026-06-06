@@ -16,3 +16,6 @@ venv/
 *.rar
 *.mp4
 *.gif
+mnist/
+.rar
+.zip
